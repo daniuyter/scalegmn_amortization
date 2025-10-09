@@ -1,12 +1,22 @@
-
-# Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks #
+<h1 align="center">Symmetry-Aware Fully-Amortized Optimization with<br/>Scale Equivariant Graph Metanetworks</h1>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=5fY2uzBu1M" target="_blank"><img src="https://img.shields.io/badge/View%20Paper-OpenReview-blue" alt="View Paper"></a>
+  <a href="https://openreview.net/forum?id=5fY2uzBu1M" target="_blank">
+    <img src="https://img.shields.io/badge/View%20Paper-OpenReview-blue" alt="View Paper">
+  </a>
 </p>
 
-This repository builds upon the codebase from the paper:  [Scale Equivariant Graph Metanetworks](https://arxiv.org/abs/2406.10685)
---
+<p align="center">
+  <strong>Freek Byrman, Bart Kuipers, Daniel Uyterlinde, and Alejandro García-Castellanos</strong><br/>
+  <em>University of Amsterdam</em>
+</p>
+
+<p align="center">
+  This repository builds upon the codebase from the paper:&nbsp;
+  <a href="https://arxiv.org/abs/2406.10685"><strong>Scale Equivariant Graph Metanetworks</strong></a>
+</p>
+
+---
 
 ## Dataset Setup
 To extract the CNN dataset move to the directory `data/` and execute:
