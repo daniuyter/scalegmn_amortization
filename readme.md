@@ -1,11 +1,14 @@
-This is the supplementary material for the paper:  
-**"Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks"**.  
 
-This codebase is an extension of the paper **"Scale Equivariant Graph Metanetworks"**.
+# Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks #
 
----
+<p align="center">
+  <a href="https://openreview.net/forum?id=5fY2uzBu1M" target="_blank"><img src="https://img.shields.io/badge/View%20Paper-OpenReview-blue" alt="View Paper"></a>
+</p>
 
+This repository builds upon the codebase from the paper:  [Scale Equivariant Graph Metanetworks](https://arxiv.org/abs/2406.10685)
+--
 
+## Dataset Setup
 To extract the CNN dataset move to the directory `data/` and execute:
 
 ```bash
@@ -13,32 +16,63 @@ tar -xvf cifar10.tar.xz
 # download cifar10 splits
 wget https://github.com/AllanYangZhou/nfn/raw/refs/heads/main/experiments/predict_gen_data_splits/cifar10_split.csv -O data/cifar10/cifar10_split.csv
 ```
-Due to storage limitations, the MLP dataset has been omitted from the supplementary materials. It will be made available separately upon request.
+
+⚠️ **Note:** Due to storage limitations, the MLP dataset is *not included* in this repository. It can be made available upon request.
 
 ## Configurations
 
-The directory `configs/cifar10` contains six configurations which correspond to the optimal hyperparameter settings we found through a grid search.
+The directory [`configs/cifar10`](configs/cifar10) contains six YAML configuration files.  
+Each corresponds to an **optimal hyperparameter setting** found via grid search.
+
+Example:
+```
+configs/
+└── cifar10/
+    ├── scalegmn_optimizer_cnn_tanh.yml
+    ├── scalegmn_optimizer_mlp_tanh.yml
+    └── ...
+```
 
 ---
 
 ## Training
 
-To do training just run:
+To start training, run the following commands:
 
 ```bash
 python -u scalegmn_optimizer_cnn_train.py --conf configs/cifar10/scalegmn_optimizer_cnn_tanh.yml
 python -u scalegmn_optimizer_mlp_train.py --conf configs/cifar10/scalegmn_optimizer_mlp_tanh.yml
+```
 
-Evaluation
+## Evaluation
 
 Once the model is trained, you can evaluate it on the test set using:
 
+```bash
 python -u scalegmn_optimizer_cnn_test.py --conf configs/cifar10/scalegmn_optimizer_cnn_tanh.yml
 python -u scalegmn_optimizer_mlp_test.py --conf configs/cifar10/scalegmn_optimizer_mlp_tanh.yml
+```
 
-Breaking Scale Equivariance
+### Breaking Scale Equivariance
 
-To break the scale equivariance by omitting the canonicalization step simply run:
+To break the scale equivariance by omitting the canonicalization step simply run the same commands with the --scalegmn_args.<cnn/mlp>_args.break_symmetry flag:
 
-python -u scalegmn_optimizer_cnn_train.py --conf configs/cifar10/scalegmn_optimizer_cnn_tanh.yml --scalegmn_args.mlp_args.break_symmetry
+```bash
+python -u scalegmn_optimizer_cnn_train.py --conf configs/cifar10/scalegmn_optimizer_cnn_tanh.yml --scalegmn_args.cnn_args.break_symmetry
 python -u scalegmn_optimizer_mlp_train.py --conf configs/cifar10/scalegmn_optimizer_mlp_tanh.yml --scalegmn_args.mlp_args.break_symmetry
+```
+
+
+## Citation
+If you find this work helpful, please cite the original paper:
+
+```bibtex
+@article{byrman2025metanetworkoptimamortization,
+  title     = {Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks},
+  author    = {Freek Byrman and Bart Kuipers and Daniel Uyterlinde and Alejandro Garcia-Castellanos},
+  booktitle = {UniReps Workshop: Unifying Representations in Neural Models (Extended Abstract Track) at NeurIPS 2025},
+  url       = {https://openreview.net/forum?id=5fY2uzBu1M}
+  year      = {2025}
+}
+```
+
