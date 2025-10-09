@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Freek Byrman, Bart Kuipers, Daniel Uyterlinde, and Alejandro García-Castellanos</strong><br/>
+  <strong>Bart Kuipers, Freek Byrman, Daniel Uyterlinde, and Alejandro García-Castellanos</strong><br/>
   <em>University of Amsterdam</em>
 </p>
 
@@ -77,7 +77,7 @@ python -u scalegmn_optimizer_mlp_train.py --conf configs/cifar10/scalegmn_optimi
 If you find this work helpful, please cite the original paper:
 
 ```bibtex
-@article{byrman2025metanetworkoptimamortization,
+@article{kuipers2025metanetworkoptimamortization,
   title     = {Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks},
   author    = {Freek Byrman and Bart Kuipers and Daniel Uyterlinde and Alejandro Garcia-Castellanos},
   booktitle = {UniReps Workshop: Unifying Representations in Neural Models (Extended Abstract Track) at NeurIPS 2025},
