@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2510.08300" target="_blank">
-    <img src="https://img.shields.io/badge/View%20Paper-OpenReview-blue" alt="View Paper">
+    <img src="https://img.shields.io/badge/View%20Paper-ArXiv-blue" alt="View Paper">
   </a>
 </p>
 
