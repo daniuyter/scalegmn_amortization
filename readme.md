@@ -77,12 +77,14 @@ python -u scalegmn_optimizer_mlp_train.py --conf configs/cifar10/scalegmn_optimi
 If you find this work helpful, please cite the original paper:
 
 ```bibtex
-@article{kuipers2025metanetworkoptimamortization,
-  title     = {Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks},
-  author    = {Bart Kuipers and Freek Byrman and Daniel Uyterlinde and Alejandro Garcia-Castellanos},
-  booktitle = {UniReps Workshop: Unifying Representations in Neural Models (Extended Abstract Track) at NeurIPS 2025},
-  url       = {https://openreview.net/forum?id=5fY2uzBu1M}
-  year      = {2025}
+@misc{kuipers2025symmetryawarefullyamortizedoptimizationscale,
+      title={Symmetry-Aware Fully-Amortized Optimization with Scale Equivariant Graph Metanetworks}, 
+      author={Bart Kuipers and Freek Byrman and Daniel Uyterlinde and Alejandro García-Castellanos},
+      year={2025},
+      eprint={2510.08300},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2510.08300}, 
 }
 ```
 
