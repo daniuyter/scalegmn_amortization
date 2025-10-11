@@ -1,7 +1,7 @@
 <h1 align="center">Symmetry-Aware Fully-Amortized Optimization with<br/>Scale Equivariant Graph Metanetworks</h1>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=5fY2uzBu1M" target="_blank">
+  <a href="https://arxiv.org/abs/2510.08300" target="_blank">
     <img src="https://img.shields.io/badge/View%20Paper-OpenReview-blue" alt="View Paper">
   </a>
 </p>
